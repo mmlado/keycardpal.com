@@ -23,6 +23,8 @@ device. Free, open source, no telemetry.
 [![Download on the App Store](/assets/badges/badge_appstore.svg)](https://apps.apple.com/app/keycard-pal/id6777478235)
 [![Get it on Google Play](/assets/badges/badge_play.png)](https://play.google.com/store/apps/details?id=com.keycardpal)
 [![Get it on F-Droid](/assets/badges/badge_fdroid.png)](https://f-droid.org/packages/com.keycardpal/)
+[![Get it on Zapstore](/assets/badges/badge_zapstore.svg)](https://zapstore.dev/apps/com.keycardpal)
+[![Get it on Obtainium](/assets/badges/badge_obtainium.png)](https://apps.obtainium.imranr.dev/redirect.html?r=obtainium://add/https://github.com/mmlado/keycard-pal)
 {: .badges .hero-badges}
 
 [All install options](#install){: .btn .btn-ghost}
@@ -341,13 +343,14 @@ Install
 ## Available on Android and iOS.
 
 Google Play carries the standard Android build and the App Store carries the iOS app. GitHub,
-F-Droid and the developer's own F-Droid repository carry both Android builds, including Keycard
-Pal Offline.
+F-Droid, Zapstore and the developer's own F-Droid repository carry both Android builds,
+including Keycard Pal Offline.
 {: .lede}
 
 [![Get the APK on GitHub](/assets/badges/badge_github.png)](https://github.com/mmlado/keycard-pal/releases/latest)
 [![Get it on Obtainium](/assets/badges/badge_obtainium.png)](https://apps.obtainium.imranr.dev/redirect.html?r=obtainium://add/https://github.com/mmlado/keycard-pal)
 [![Get it on F-Droid](/assets/badges/badge_fdroid.png)](https://f-droid.org/packages/com.keycardpal/)
+[![Get it on Zapstore](/assets/badges/badge_zapstore.svg)](https://zapstore.dev/apps/com.keycardpal)
 [![Get it on Google Play](/assets/badges/badge_play.png)](https://play.google.com/store/apps/details?id=com.keycardpal)
 [![Download on the App Store](/assets/badges/badge_appstore.svg)](https://apps.apple.com/app/keycard-pal/id6777478235)
 {: .badges}
@@ -357,7 +360,10 @@ signed by the developer. Two different signatures means one cannot update the ot
 source and stay with it. F-Droid carries [Keycard Pal](https://f-droid.org/packages/com.keycardpal/)
 and [Keycard Pal Offline](https://f-droid.org/packages/com.keycardpal.offline/), and publishes a
 release only when its own build from source matches the GitHub APK byte for byte. The
-developer's own F-Droid repository, below, serves the same APKs as soon as a release is tagged.
+developer's own F-Droid repository, below, serves the same APKs as soon as a release is tagged. Zapstore
+carries [Keycard Pal](https://zapstore.dev/apps/com.keycardpal) and
+[Keycard Pal Offline](https://zapstore.dev/apps/com.keycardpal.offline) as the GitHub APKs for
+64-bit ARM phones.
 {: .note}
 
 <div class="facts">
